@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morph Proxy V1.6 - Official</title>
+    <link rel="icon" type="image/png" href="images/Proyek_Baru_186_56C332C22.png"> 
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="side-nav">
+        <div class="logo-container">
+            <img src="images/Proyek_Baru_186_56C332C22.png" alt="Morph Proxy Logo" class="logo-img">
+        </div>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link-item active">HOME</a>
+            <a href="#aboutus" class="nav-link-item">ABOUT US</a>
+            <a href="#diagnostics" class="nav-link-item">STATUS</a>
+            <a href="#features" class="nav-link-item">FEATURES</a> 
+            <a href="#updatelog" class="nav-link-item">LOG</a> 
+            <a href="#plans" class="nav-link-item">GET KEY</a> 
+            <a href="#guide" class="nav-link-item">SETUP</a>
+        </div>
+        
+        <div class="quick-launch">
+            <h4>QUICK ACCESS //</h4>
+            <a href="#cmd-console" class="ql-link">Terminal Console</a>
+            <a href="https://discord.gg/morph" target="_blank" class="ql-link">Discord Hub</a>
+        </div>
+
+        <a href="https://discord.gg/morph" target="_blank" class="cta-discord">
+            <svg class="discord-icon-svg" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M20.211 4.398c-1.884-.814-3.882-1.4-5.967-1.688l-.208-.028-.225-.038a.057.057 0 00-.036-.001c-1.396-.11-2.825-.11-4.22 0-.01.002-.016.002-.023.003-.02.004-.041.008-.061.011-.061.01-.122.02-.182.031-.059.011-.118.022-.178.033-.06.01-.12.02-.178.031-.035.006-.068.01-.102.016l-.288.05c-1.285.23-2.54.59-3.743 1.07-2.673 1.077-4.832 3.018-6.077 5.71a1.001 1.001 0 00.323 1.258c.414.281.996.177 1.259-.28l.044-.078c.843-1.47 2.067-2.784 3.585-3.83 1.26-.879 2.65-1.545 4.1-1.994.522-.16 1.05-.286 1.583-.377a.066.066 0 00.024-.002c.007-.001.013-.002.02-.002.022-.003.045-.005.068-.007.037-.003.075-.005.113-.007h.001c.046-.002.09-.004.136-.005.065-.002.13-.003.195-.003 1.047 0 2.09.08 3.125.24.238.037.47.086.69.146.06.016.117.032.176.048 1.405.414 2.723 1.072 3.93 1.944 1.624 1.155 2.977 2.67 3.924 4.41.246.44.78.614 1.222.368a1.002 1.002 0 00.368-1.222c-.93-1.66-2.18-3.085-3.64-4.22zm-4.708 8.165c.571-.054 1.144-.132 1.7-.234-.401-.58-.87-1.1-1.4-1.57-.464-.405-.96-.757-1.47-.988-.23-.102-.467-.184-.71-.247-.07-.018-.142-.03-.213-.04a1 1 0 00-.737.58c-.146.29-.072.63.155.84.44.407.9.782 1.35 1.137.28.21.564.41.84.6zm-8.872 0c.57-.054 1.14-.132 1.7-.234-.4-.58-.87-1.1-1.39-1.57-.46-.405-.96-.757-1.47-.988-.23-.102-.46-.184-.71-.247-.07-.018-.14-.03-.21-.04a1 1 0 00-.74.58c-.14.29-.07.63.15.84.44.407.9.782 1.35 1.137.28.21.56.41.84.6zM9.47 21.503c-.02-.001-.04-.002-.06-.003l-.04-.002c-.015-.001-.03-.002-.045-.003-.03-.002-.06-.004-.09-.006-.03-.002-.06-.003-.09-.005a.01.01 0 00-.007-.001c-.012-.001-.023-.002-.035-.003-.04-.002-.08-.004-.12-.005-.03-.001-.06-.003-.09-.004l-.07-.002-.07-.003c-1.36-.05-2.73-.13-4.07-.23-1.3-.1-2.58-.23-3.8-.39-.12-.01-.24-.03-.36-.04a1 1 0 00-.91 1.18c.07.41.48.66.89.59.1.01.2.02.3.03 1.1.13 2.2.25 3.32.35 1.25.11 2.5.19 3.73.23.01.001.03.001.04.002.04.001.07.002.11.003.003.001.006.001.009.001l.08.003c.01.001.02.001.03.001.05.002.1.003.15.004.03.001.07.002.1.003.03.001.06.002.09.003h.001c.04.001.08.002.12.003.03.001.07.002.1.003.04.001.08.002.12.003.4.01.8.02 1.2.03.26.01.52.02.78.02.26 0 .52 0 .78-.01.38-.01.76-.02 1.13-.03 1.13-.03 2.26-.09 3.38-.17 1.27-.08 2.52-.19 3.74-.32.12-.01.23-.02.35-.03.4-.04.8-.29.89-.7c.07-.4-.18-.8-.59-.89a.998 0 00-.3-.02c-1.22.12-2.47.23-3.7.34-1.35.12-2.72.2-4.09.25-.01.001-.02.001-.03.001-.05.001-.1.002-.15.003-.01.001-.02.001-.03.001zM8.3 14.503a1 1 0 00.9-.6c.07-.15.11-.3.12-.46l.006-.08c.002-.03-.001-.06-.001-.09v-.006c-.002-.02-.002-.03-.004-.05-.008-.09-.017-.18-.027-.27-.01-.1-.022-.2-.035-.3-.013-.1-.027-.2-.043-.29-.016-.09-.033-.18-.05-.27-.018-.09-.036-.18-.056-.27l-.004-.01a.997 0 00-1.72.63c-.09.28-.08.57.04.84.09.2.2.39.32.58.12.19.25.38.39.56.14.18.28.36.43.53.15.17.3.34.46.5l.08.09c.04.04.07.08.11.12.04.04.08.08.12.12.03.04.06.07.09.11.03.03.06.06.09.09a.996 0 00.56.27zM16 14.503a1 1 0 00.56-.27c.03-.03.06-.06.09-.09.03-.04.06-.07.09-.11.04-.04.08-.08.12-.12.04-.04.07-.08.11-.12.16-.16.31-.33.46-.5.15-.17.3-.35.43-.53.14-.18.27-.37.39-.56.12-.19.23-.38.32-.58.12-.27.13-.56.04-.84a.997 0 00-1.72-.63l-.004.01c-.02.09-.038.18-.056.27-.017.09-.034.18-.05.27-.016.09-.03.19-.043.29-.013.1-.025.2-.035.3-.01.09-.019.18-.027.27-.002.02-.002.03-.004.05v-.006c-.001.03-.004.06-.001.09l.006.08c.01.16.05.31.12.46a1 1 0 00.9.6z"/></svg>
+            DISCORD
+        </a>
+    </nav>
+
+    <main class="main-content">
+        
+        <section id="hero" class="hero-section section-padding">
+            <div class="hero-content">
+                <h1 class="main-title-v3">The <span class="highlight-ultimate">Ultimate</span> Growtopia Proxy Experience</h1>
+                <p class="subtitle-v3">Morph Proxy is the **GT-Core OMEGA** standard for speed, security, and stability.</p>
+                
+                <div class="cta-group-v3">
+                    <a href="https://discord.gg/morph" target="_blank" class="cta-primary clean-button discord-cta">
+                        JOIN OUR DISCORD NOW!
+                    </a>
+                    <a href="#diagnostics" class="status-cta">
+                        <span class="live-dot"></span><span id="player-count">47</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="status-dashboard" data-animation="reveal">
+                <div class="status-item">
+                    <span class="status-label">ONLINE NODES</span>
+                    <span class="status-value success-color">12 / 12</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">DISCORD MEMBERS</span>
+                    <span id="member-count" class="status-value accent-color">526</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">AVG LATENCY</span>
+                    <span class="status-value">1ms</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">KEY STATUS</span>
+                    <span class="status-value success-color">OMEGA ACTIVE</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="aboutus" class="aboutus-section section-padding">
+            <h2 class="section-title-about">// WHY CHOOSE MORPH: GT-CORE OMEGA</h2>
+            <div class="intro-box" data-animation="reveal">
+                <p class="intro-text">
+                    In the competitive world of <span class="highlight-text">Growtopia</span>, <span class="highlight-text">speed</span> and <span class="highlight-text">security</span> are everything. Morph Proxy isn't just a client; it's a dedicated <span class="highlight-text">low-latency injection system</span> running on advanced, optimized routing servers. We bypass network bottlenecks, ensuring **sub-1ms connection times** for flawless farming, quick trading, and zero disconnects. Our <span class="highlight-text">Injection Key</span> technology guarantees <span class="highlight-text">end-to-end security</span> and is continuously updated to ensure a <span class="highlight-text">100% stable bypass</span> against the latest GT patches. Choose the professional standard—choose Morph.
+                </p>
+                <div class="about-metrics-grid">
+                    <div class="metric-item">
+                        <span class="metric-value">99.99%</span>
+                        <span class="metric-label">UPTIME GUARANTEE</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value">0</span>
+                        <span class="metric-label">DETECTION HISTORY</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value">1ms</span>
+                        <span class="metric-label">AVG LATENCY</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="diagnostics" class="diagnostics-section section-padding">
+            <h2>// GT-CORE OMEGA STABILITY OVERVIEW</h2>
+            <div class="telemetry-grid">
+                <div class="telemetry-card" data-animation="reveal">
+                    <h3>[01] ROUTE OPTIMIZATION</h3>
+                    <p>Status: <span class="highlight-text">OMEGA-MAX</span>. 99.99% route efficiency maintained. Auto-rerouting active.</p>
+                    <a href="#" class="view-detail-btn">View Log</a>
+                </div>
+                <div class="telemetry-card" data-animation="reveal">
+                    <h3>[02] CONNECTION SECURITY</h3>
+                    <p>Status: <span class="highlight-text">SECURE</span>. OMEGA-Protocol encryption active. No data leaks detected.</p>
+                    <a href="#" class="view-detail-btn">Check Protocol</a>
+                </div>
+                <div class="telemetry-card" data-animation="reveal">
+                    <h3>[03] BYPASS HEALTH</h3>
+                    <p>Status: <span class="highlight-text">STABLE</span>. Latest GT patches are bypassed. Zero detection history.</p>
+                    <a href="#" class="view-detail-btn">Run Integrity Test</a>
+                </div>
+            </div>
+            
+            <div id="cmd-console" class="command-console" data-animation="reveal">
+                <div class="console-header-bar">TERMINAL CONSOLE [ OMEGA MODE ]</div>
+                <div id="console-output" class="console-output">
+                    <span class="prompt">MORPH_V3.0 &gt; </span> Initializing GT-Core OMEGA Injector... <br>
+                    <span class="prompt">MORPH_V3.0 &gt; </span> Security handshake complete... [ <span class="success-color">OK</span> ]<br>
+                    <span class="prompt">MORPH_V3.0 &gt; </span> Ready for injection key. Type 'HELP' for commands.
+                </div>
+                <div class="console-input-line">
+                    <span class="prompt">USER &gt; </span> <input type="text" id="console-input" placeholder="Enter Command..." autocomplete="off">
+                </div>
+            </div>
+
+        </section>
+
+        <section id="features" class="features-section section-padding">
+            <h2>// GT-CORE OMEGA FEATURES</h2>
+            <div class="feature-grid">
+                <div class="feature-card" data-animation="reveal">
+                    <h3>[01] SUB-1MS LATENCY</h3>
+                    <p>Optimized routing for near **instantaneous** command execution, eliminating all network lag in Growtopia.</p>
+                    <a href="#" class="feature-config-btn">ACTIVATE</a>
+                </div>
+                <div class="feature-card" data-animation="reveal">
+                    <h3>[02] OMEGA MASKING</h3>
+                    <p>Advanced IP masking that uses <span class="highlight-text">non-sequential routing</span>, making client detection virtually impossible.</p>
+                    <a href="#" class="feature-config-btn">CONFIGURE</a>
+                </div>
+                <div class="feature-card" data-animation="reveal">
+                    <h3>[03] SECURE DL TRANSFERS</h3>
+                    <p>Our protocol is designed to protect your valuable <span class="highlight-text">Diamond Locks (DLs)</span> and items during any transaction.</p>
+                    <a href="#" class="feature-config-btn">CHECK STATUS</a>
+                </div>
+                <div class="feature-card" data-animation="reveal">
+                    <h3>[04] AUTO-PATCH UPDATER</h3>
+                    <p>The client constantly scans for new <span class="highlight-text">GT patches</span> and automatically updates the injection method seamlessly.</p>
+                    <a href="#" class="feature-config-btn">VIEW LOG</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="updatelog" class="updatelog-section section-padding">
+            <h2>// LATEST UPDATE LOG: V3.0 OMEGA</h2>
+            <div class="log-container">
+                <div class="log-entry" data-animation="reveal">
+                    <span class="log-date">OCT 31, 2025</span>
+                    <h3 class="log-title">[NEW] GT-Core OMEGA Protocol Launch</h3>
+                    <p>Full transition to **V3.0**, featuring sub-1ms routing and enhanced <span class="highlight-text">OMEGA Masking</span>.</p>
+                </div>
+                <div class="log-entry" data-animation="reveal">
+                    <span class="log-date">OCT 31, 2025</span>
+                    <h3 class="log-title">[FIX] Codebase Optimization</h3>
+                    <p>Clean code pass completed. All front-end assets are now fully optimized for speed and modern browsers.</p>
+                </div>
+                <div class="log-entry" data-animation="reveal">
+                    <span class="log-date">OCT 30, 2025</span>
+                    <h3 class="log-title">[FIX] Server Stability Upgrade</h3>
+                    <p>Hardware upgraded to ensure <span class="highlight-text">99.99% uptime</span> guarantee.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="plans" class="plans-section section-padding">
+            <h2>// GET YOUR OMEGA INJECTION KEY</h2>
+            <div class="pricing-card" data-animation="reveal">
+                <span class="tag">LIFETIME ACCESS</span>
+                <h3>MORPH OMEGA KEY</h3>
+                <div class="price-box">
+                    <span class="dls-cost">100 DLs</span> 
+                    <span class="price-note">/ ONE TIME FEE</span>
+                </div>
+                <ul>
+                    <li>&gt; Lifetime key, valid for all future updates.</li>
+                    <li>&gt; <span class="highlight-text">Sub-1ms GT Connection.</span></li>
+                    <li>&gt; Access to all OMEGA-level Features.</li>
+                    <li>&gt; Dedicated Discord support.</li>
+                </ul>
+                <a href="https://discord.gg/morph" target="_blank" class="cta-plan clean-button">
+                    BUY KEY VIA DISCORD
+                </a>
+                <p class="note">// Transaction secured via the official Discord shop.</p>
+            </div>
+        </section>
+
+        <section id="guide" class="guide-section section-padding">
+            <h2>// QUICK SETUP GUIDE</h2>
+            <div class="step-card-container">
+                <div class="step-card" data-animation="reveal">
+                    <span class="step-number">01</span>
+                    <h3>PURCHASE</h3>
+                    <p>Get your <span class="highlight-dls">100 DLs</span> <span class="highlight-text">Injection Key</span> from our Discord shop.</p>
+                </div>
+                <div class="step-card" data-animation="reveal">
+                    <span class="step-number">02</span>
+                    <h3>DOWNLOAD</h3>
+                    <p>Download the latest official client file via the private channel.</p>
+                </div>
+                <div class="step-card" data-animation="reveal">
+                    <span class="step-number">03</span>
+                    <h3>INJECT</h3>
+                    <p>Run the client, enter your key, and <span class="highlight-text">INJECT</span> into the GT server.</p>
+                </div>
+            </div>
+        </section>
+    
+        <footer>
+            <p>// 2025 MORPH PROXY WEBSITE. GT-CORE OMEGA. // END TRANSMISSION.</p>
+        </footer>
+    
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
